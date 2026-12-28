@@ -15,7 +15,7 @@
 </h2>
 
 ```bash
-$ whoami
+$ Thinuka
 
 Name       : Thinuka
 Role       : Student & Developer
