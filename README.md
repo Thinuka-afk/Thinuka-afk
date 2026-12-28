@@ -17,7 +17,7 @@
 </h2>
 
 ```text
-$ whoami
+$ Thinuka
 
 Name       : Thinuka
 Role       : Student & Developer
