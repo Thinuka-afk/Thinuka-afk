@@ -22,7 +22,7 @@ $ Thinuka
 Name       : Thinuka
 Role       : Student & Developer
 Interests  : Programming, technology, gaming
-Currently  : Learning and building projects
+Currently Learning  :  Rust
 ```
 
 <h2>
