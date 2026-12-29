@@ -4,7 +4,7 @@
 
 ### Hello there 👋
 
-**Student · Developer · Tech Enthusiast**
+**Student · Developer · Tech Enthusiast · Gamer**
 
 [Visit my website](https://thinuka-afk.github.io/) · [Pinterest](https://pin.it/5FPgSeotj)
 
@@ -60,7 +60,7 @@ Currently  : Learning and building projects
 
 ```text
 $ echo "Thanks for visiting my profile."
-no fihshe still
+still under construction
 $ _
 ```
 
