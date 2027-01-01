@@ -6,8 +6,7 @@
 
 **Student · Developer · Tech Enthusiast · Gamer**
 
-[Visit my website](https://thinuka-afk.github.io/) · [Pinterest](https://pin.it/5FPgSeotj)
-
+[Visit my website](https://thinuka-afk.github.io/) 
 </div>
 
 ---
